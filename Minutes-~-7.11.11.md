@@ -1,1 +1,23 @@
-##Classes
+##Class Specifications
+###DriveTrain
+* Contains different drive types - tank, omnidirectional
+* Relies on a coordinate system, enabling point-oriented control
+* Owns all sensors relevant to control of movement
+###SensorHelper
+* Is extended by end-user
+* The DriveTrain uses SensorHelper children to determine what method(s) of control to utilize
+###Config
+NOTE: Will either take the form of a java property file, or a regular config file that we make our own parser for
+* Contains all necessary parameters for the DriveTrain - motors, sensors, etc
+* Is passed to the DriveTrain when it is constructed
+###UserIO
+* Owns joysticks, an EnhancedIO helper class, digitalIO (for lights on robot)
+* Contains accessor methods for a wide range of inputs on both the robot and OI side
+* Implements a write() function that determines whether to print to stdout, to aggregate and print later, or to write to a log file
+* getX() and getY() methods, similar to the Joystick.getX() and getY() methods of WPIlibj, except with greater flexibility in that the methods can use other input to determine X and Y axis data as well, such as buttons on a joystick.
+###Log
+* A helper class for UserIO
+* Handles printing logic for the UserIO write() function
+###Dashboard
+* Similar to past Dashboard classes, it packs data and pushes it to the LabVIEW Dashboard
+* Is dynamic: one can add and remove 
