@@ -9,7 +9,7 @@
 ##Even cooler
 * A self-checking tab: upon bootup, robot tests different actuators and sensors and indicates the status of different components
 
-### Even cooler-er
+### Even cooler-er-er
 * Animate log data in VIRSYS, to "watch" the match again!
 
 ##Notes
