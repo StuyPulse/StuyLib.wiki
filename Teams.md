@@ -1,21 +1,24 @@
 ##Framework Team
-_Development lead_: Alex Carrillo
+###Responsibility
+To implement the framework of the entire library
 
-Developers (Need three more programmers):
-
-* Blake Elias
+###Programmers
+- _Alex Carrillo_
+- Blake Elias
 
 ##DriveTrain Team
-*Development lead*: Blake Elias
+###Responsibility
+To develop ingenious solutions for locomotion control, including various drive systems and "point drive"
 
-Developers:
-
-* Alex Carrillo
+###Programmers
+- _Blake Elias_
+- Alex Carrillo
 
 ##Dashboard Team
-Development lead: *Kevin Wang*
+###Responsibility
+To design a highly utilitarian LabVIEW dashboard, as well as necessary robot-side backend software
 
-Developers:
-    
-* Peter Jasko
-* Eric Lam
+###Programmers
+- _Kevin Wang_
+- Peter Jasko
+- Eric Lam
