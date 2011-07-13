@@ -26,4 +26,4 @@ NOTE: Will either take the form of a java property file, or a regular config fil
 ##Dashboard
 * Similar to past Dashboard classes, it packs data and pushes it to the LabVIEW Dashboard
 * Is dynamic: users can add and remove information to be sent to the dashboard with ease
-* Can determine at runtime what needs to be graphed
+* Can determine at runtime what data needs to be sent to the LV Dashboard
