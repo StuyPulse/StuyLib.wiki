@@ -1,6 +1,6 @@
 ##Framework Team
 ###Responsibility
-To implement the library infrastructure.
+Implement the library infrastructure.
 
 ###Programmers
 - _Alex Carrillo_
@@ -8,7 +8,7 @@ To implement the library infrastructure.
 
 ##DriveTrain Team
 ###Responsibility
-To develop ingenious solutions for locomotion control, including various drive systems and "point drive."
+Develop ingenious solutions for locomotion control, including various drive systems and "point drive."
 
 ###Programmers
 - _Blake Elias_
@@ -16,7 +16,7 @@ To develop ingenious solutions for locomotion control, including various drive s
 
 ##Dashboard Team
 ###Responsibility
-To design a highly utilitarian LabVIEW dashboard, as well as necessary robot-side backend software.
+Design a highly utilitarian LabVIEW dashboard, as well as necessary robot-side backend software.
 
 ###Programmers
 - _Kevin Wang_
