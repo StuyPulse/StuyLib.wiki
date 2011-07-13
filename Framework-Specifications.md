@@ -12,6 +12,7 @@
 
 ##Config
 NOTE: Will either take the form of a java property file, or a regular config file that we make our own parser for
+
 * Contains all necessary parameters for the DriveTrain - motors, sensors, etc
 * Is passed to the DriveTrain when it is constructed
 
