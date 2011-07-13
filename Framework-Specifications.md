@@ -3,6 +3,7 @@
 * Contains different drive types - tank, omnidirectional
 * Relies on a coordinate system, enabling point-oriented control
 * Owns all sensors relevant to control of movement
+* Autonomous mode may use methods of control that rely on velocity and coordinate-location-based control, whereas teleop mode may employ simpler methods
 
 ##SensorHelper
 * Is extended by end-user
