@@ -2,7 +2,7 @@
 ###Responsibility
 Implement the library infrastructure.
 
-###Programmers
+###Programmers (Need three more)
 - _Alex Carrillo_
 - Blake Elias
 
