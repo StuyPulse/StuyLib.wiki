@@ -5,6 +5,7 @@ Stuylib is both a toolkit and a framework for WPIlibj projects.  When completed,
 * A Cartesian coordinate system that works with sensors and motors to control robot locomotion
 * Support for various drivetrain systems and methods of teleoperated control
 * A LabVIEW Dashboard that reports all sensor data, providing users with information that can be analyzed later to "replay" a match from the robot's perspective
+
 ###Links
 * [[Teams]]
 * [[Dashboard Specifications]]
