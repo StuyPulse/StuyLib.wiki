@@ -13,15 +13,22 @@
 * Is dynamic: users can add and remove information to be sent to the dashboard with ease
 * Can determine at runtime what data needs to be sent to the LV Dashboard
 
-###UserIO
-* Owns joysticks, an EnhancedIO helper class, digitalIO (for lights on robot)
+###UserInput
+* Owns:
+    * joysticks
+    * EnhancedIO singleton (shared with UserOutput, too)
+* getX() and getY() methods, similar to the Joystick.getX() and getY() methods of WPIlibj, except with greater flexibility in that the methods can use other input to determine X and Y axis data as well, such as buttons on a joystick.
 * Contains accessor methods for a wide range of inputs on both the robot and OI side
+
+###UserOutput
+* Owns:
+    * EnhancedIO singleton (shared with UserInput)
+    * digitalIO (for lights on robot)
 * Implements a write() function that determines whether to
     * print to stdout
     * to aggregate and print later
     * write to a log file
     * push to Dashboard
-* getX() and getY() methods, similar to the Joystick.getX() and getY() methods of WPIlibj, except with greater flexibility in that the methods can use other input to determine X and Y axis data as well, such as buttons on a joystick.
 
 ##stuylib.name_here
 ###DriveTrain
