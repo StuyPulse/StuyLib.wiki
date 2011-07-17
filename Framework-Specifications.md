@@ -1,32 +1,36 @@
 #Class Specifications
-##DriveTrain
-* Contains different drive types - tank, omnidirectional
-* Relies on a coordinate system, enabling point-oriented control
-* Owns all sensors relevant to control of movement
-* Autonomous mode may use methods of control that rely on velocity and coordinate-location-based control, whereas teleop mode may employ simpler methods
+##stuylib.io
+###Log
+* A helper class for UserIO
+* Handles printing logic for the UserIO write() function
 
-##SensorHelper
-* Is extended by end-user
-* The DriveTrain uses SensorHelper children to determine what method(s) of control to utilize
-* Acts as a PIDSource for feedback to coordinate drive methods  (i.e. a getAvgDistance on the encoders, or an integral of encoder & gyro movement for full X-Y position)
-
-##Config
-NOTE: Will either take the form of a java property file, or a regular config file that we make our own parser for
-
-* Contains all necessary parameters for the DriveTrain - motors, sensors, etc
-* Is passed to the DriveTrain when the DriveTrain is constructed
-
-##UserIO
+###UserIO
 * Owns joysticks, an EnhancedIO helper class, digitalIO (for lights on robot)
 * Contains accessor methods for a wide range of inputs on both the robot and OI side
 * Implements a write() function that determines whether to print to stdout, to aggregate and print later, or to write to a log file
 * getX() and getY() methods, similar to the Joystick.getX() and getY() methods of WPIlibj, except with greater flexibility in that the methods can use other input to determine X and Y axis data as well, such as buttons on a joystick.
 
-##Log
-* A helper class for UserIO
-* Handles printing logic for the UserIO write() function
+stuylib.<insert_name>
+###DriveTrain
+* Contains different drive types - tank, omnidirectional
+* Relies on a coordinate system, enabling point-oriented control
+* Owns all sensors relevant to control of movement
+* Autonomous mode may use methods of control that rely on velocity and coordinate-location-based control, whereas teleop mode may employ simpler methods
 
-##Dashboard
+stuylib.<insert_name>
+###SensorHelper
+* Is extended by end-user
+* The DriveTrain uses SensorHelper children to determine what method(s) of control to utilize
+* Acts as a PIDSource for feedback to coordinate drive methods  (i.e. a getAvgDistance on the encoders, or an integral of encoder & gyro movement for full X-Y position)
+
+###Config
+NOTE: Will either take the form of a java property file, or a regular config file that we make our own parser for
+
+* Contains all necessary parameters for the DriveTrain - motors, sensors, etc
+* Is passed to the DriveTrain when the DriveTrain is constructed
+
+##stuylib.<insert_name>
+###Dashboard
 * Similar to past Dashboard classes, it packs data and pushes it to the LabVIEW Dashboard
 * Is dynamic: users can add and remove information to be sent to the dashboard with ease
 * Can determine at runtime what data needs to be sent to the LV Dashboard
