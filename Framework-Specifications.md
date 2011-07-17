@@ -8,10 +8,19 @@
 * helper for UserIO
 * read/write logic for Cypress FIRSTouch board, or other driver station board of choice
 
+###Dashboard
+* Similar to past Dashboard classes, it packs data and pushes it to the LabVIEW Dashboard
+* Is dynamic: users can add and remove information to be sent to the dashboard with ease
+* Can determine at runtime what data needs to be sent to the LV Dashboard
+
 ###UserIO
 * Owns joysticks, an EnhancedIO helper class, digitalIO (for lights on robot)
 * Contains accessor methods for a wide range of inputs on both the robot and OI side
-* Implements a write() function that determines whether to print to stdout, to aggregate and print later, or to write to a log file
+* Implements a write() function that determines whether to
+    * print to stdout
+    * to aggregate and print later
+    * write to a log file
+    * push to Dashboard
 * getX() and getY() methods, similar to the Joystick.getX() and getY() methods of WPIlibj, except with greater flexibility in that the methods can use other input to determine X and Y axis data as well, such as buttons on a joystick.
 
 ##stuylib.name_here
@@ -32,9 +41,3 @@ NOTE: Will either take the form of a java property file, or a regular config fil
 
 * Contains all necessary parameters for the DriveTrain - motors, sensors, etc
 * Is passed to the DriveTrain when the DriveTrain is constructed
-
-##stuylib.name_here
-###Dashboard
-* Similar to past Dashboard classes, it packs data and pushes it to the LabVIEW Dashboard
-* Is dynamic: users can add and remove information to be sent to the dashboard with ease
-* Can determine at runtime what data needs to be sent to the LV Dashboard
