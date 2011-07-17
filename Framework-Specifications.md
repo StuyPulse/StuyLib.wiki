@@ -10,14 +10,14 @@
 * Implements a write() function that determines whether to print to stdout, to aggregate and print later, or to write to a log file
 * getX() and getY() methods, similar to the Joystick.getX() and getY() methods of WPIlibj, except with greater flexibility in that the methods can use other input to determine X and Y axis data as well, such as buttons on a joystick.
 
-stuylib.name_here
+##stuylib.name_here
 ###DriveTrain
 * Contains different drive types - tank, omnidirectional
 * Relies on a coordinate system, enabling point-oriented control
 * Owns all sensors relevant to control of movement
 * Autonomous mode may use methods of control that rely on velocity and coordinate-location-based control, whereas teleop mode may employ simpler methods
 
-stuylib.name_here
+##stuylib.name_here
 ###SensorHelper
 * Is extended by end-user
 * The DriveTrain uses SensorHelper children to determine what method(s) of control to utilize
