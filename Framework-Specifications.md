@@ -4,6 +4,10 @@
 * A helper class for UserIO
 * Handles printing logic for the UserIO write() function
 
+###EnhancedIO
+* helper for UserIO
+* read/write logic for Cypress FIRSTouch board, or other driver station board of choice
+
 ###UserIO
 * Owns joysticks, an EnhancedIO helper class, digitalIO (for lights on robot)
 * Contains accessor methods for a wide range of inputs on both the robot and OI side
