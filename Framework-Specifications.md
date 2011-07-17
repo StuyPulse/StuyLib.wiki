@@ -10,14 +10,14 @@
 * Implements a write() function that determines whether to print to stdout, to aggregate and print later, or to write to a log file
 * getX() and getY() methods, similar to the Joystick.getX() and getY() methods of WPIlibj, except with greater flexibility in that the methods can use other input to determine X and Y axis data as well, such as buttons on a joystick.
 
-stuylib.<insert_name>
+stuylib.name_here
 ###DriveTrain
 * Contains different drive types - tank, omnidirectional
 * Relies on a coordinate system, enabling point-oriented control
 * Owns all sensors relevant to control of movement
 * Autonomous mode may use methods of control that rely on velocity and coordinate-location-based control, whereas teleop mode may employ simpler methods
 
-stuylib.<insert_name>
+stuylib.name_here
 ###SensorHelper
 * Is extended by end-user
 * The DriveTrain uses SensorHelper children to determine what method(s) of control to utilize
@@ -29,7 +29,7 @@ NOTE: Will either take the form of a java property file, or a regular config fil
 * Contains all necessary parameters for the DriveTrain - motors, sensors, etc
 * Is passed to the DriveTrain when the DriveTrain is constructed
 
-##stuylib.<insert_name>
+##stuylib.name_here
 ###Dashboard
 * Similar to past Dashboard classes, it packs data and pushes it to the LabVIEW Dashboard
 * Is dynamic: users can add and remove information to be sent to the dashboard with ease
