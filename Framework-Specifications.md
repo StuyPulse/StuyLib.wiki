@@ -37,7 +37,7 @@
 * Owns all sensors relevant to control of movement
 * Autonomous mode may use methods of control that rely on velocity and coordinate-location-based control, whereas teleop mode may employ simpler methods
 
-##stuylib.name_here
+##stuylib.util
 ###SensorHelper
 * Is extended by end-user
 * The DriveTrain uses SensorHelper children to determine what method(s) of control to utilize
