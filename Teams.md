@@ -2,9 +2,10 @@
 ###Responsibility
 Implement the library infrastructure.
 
-###Programmers (Need three more)
+###Programmers (Need two more)
 - _Alex Carrillo_
 - Blake Elias
+- Q
 
 ##DriveTrain Team
 ###Responsibility
