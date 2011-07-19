@@ -8,7 +8,7 @@
 * helper for UserIO
 * read/write logic for Cypress FIRSTouch board, or other driver station board of choice
 
-###Dashboard
+###DashboardUpdater
 * Similar to past Dashboard classes, it packs data and pushes it to the LabVIEW Dashboard
 * Is dynamic: users can add and remove information to be sent to the dashboard with ease
 * Can determine at runtime what data needs to be sent to the LV Dashboard
