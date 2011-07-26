@@ -56,3 +56,4 @@ NOTE: Will either take the form of a java property file, or a regular config fil
 
 * Contains all necessary parameters for the DriveTrain - motors, sensors, etc
 * Is passed to the DriveTrain when the DriveTrain is constructed
+* Contains relationships between encoders and corresponding motors
