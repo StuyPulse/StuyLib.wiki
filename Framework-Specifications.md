@@ -2,7 +2,10 @@
 ##stuylib.io
 ###Log
 * A helper class for UserIO
-* Handles printing logic for the UserIO write() function
+* Handles printing logic for the UserOutput write() function, determining whether to:
+    * print data to stdout
+    * aggregate data, then print all at once in the end
+    * write data to a logfile
 
 ###EnhancedIO
 * helper for UserIO
@@ -27,10 +30,8 @@
     * EnhancedIO singleton (shared with UserInput)
     * digitalIO (for lights on robot)
 * Implements a write() function that determines whether to
-    * print to stdout
-    * to aggregate and print later
-    * write to a log file
-    * push to Dashboard
+    * delegate data writing to the Log class
+    * send data to DashboardUpdater
 
 ##stuylib.dt
 ###DriveTrain
