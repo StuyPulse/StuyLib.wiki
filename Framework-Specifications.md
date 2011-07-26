@@ -30,12 +30,21 @@
     * write to a log file
     * push to Dashboard
 
-##stuylib.name_here
+##stuylib.dt
 ###DriveTrain
-* Contains different drive types - tank, omnidirectional
+* Superclass for three different drive types - tank, mecanum, and swerve drive
 * Relies on a coordinate system, enabling point-oriented control
 * Owns all sensors relevant to control of movement
 * Autonomous mode may use methods of control that rely on velocity and coordinate-location-based control, whereas teleop mode may employ simpler methods
+
+###MecanumDrive
+* Contains velocity, position, and heading control implementations for mecanum drivetrains
+
+###TankDrive
+* Contains velocity, position, and heading control implementations for tank-style drivetrains
+
+###SwerveDrive
+* Contains velocity, position, and heading control implementations for swerve-drive (a.k.a. "vector drive) systems
 
 ##stuylib.util
 ###SensorHelper
