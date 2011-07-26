@@ -32,10 +32,9 @@
 
 ##stuylib.dt
 ###DriveTrain
-* Superclass for three different drive types - tank, mecanum, and swerve drive
+* Abstract superclass for three different drive types - tank, mecanum, and swerve drive
 * Relies on a coordinate system, enabling point-oriented control
-* Owns all sensors relevant to control of movement
-* Autonomous mode may use methods of control that rely on velocity and coordinate-location-based control, whereas teleop mode may employ simpler methods
+* Autonomous mode may use methods of control that rely on velocity and coordinate-location-based control, whereas teleop mode uses simpler, more direct methods
 
 ###MecanumDrive
 * Contains velocity, position, and heading control implementations for mecanum drivetrains
