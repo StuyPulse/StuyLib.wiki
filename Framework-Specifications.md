@@ -54,15 +54,15 @@
 * The DriveTrain uses SensorHelper children to determine what method(s) of control to utilize
 * Acts as a PIDSource for feedback to coordinate drive methods  (i.e. a getAvgDistance on the encoders, or an integral of encoder & gyro movement for full X-Y position)
 
-###Encoder
-* WPIilbj Encoder wrapper, automatically sends data to a DashboardUpdater instance
+###XEncoder
+* Extends WPIilbj Encoder, automatically sends data to a DashboardUpdater instance
 * Has getAvgDistance() and getSpeed() methods
 
-###Gyro
-* WPIilbj Encoder wrapper, automatically sends data to a DashboardUpdater instance
+###XGyro
+* Extends WPIlibj Gyro, automatically sends data to a DashboardUpdater instance
 
 ###Potentiometer
-* WPIilbj Encoder wrapper, automatically sends data to a DashboardUpdater instance
+* Reports pot position from 0 to 1, automatically sends data to a DashboardUpdater instance
 
 ###Config
 NOTE: Will either take the form of a java property file, or a regular config file that we make our own parser for
