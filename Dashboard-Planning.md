@@ -14,10 +14,10 @@
 
 ## Data type
 * Cluster
-    * Array of 20 booleans
-    * Array of 20 floats
-    * Array of 5 ints
-    * Array of 5 strings
+    * Cluster of 20 booleans
+    * Cluster of 20 floats
+    * Cluster of 5 ints
+    * Cluster of 5 strings
 
 By the way if we ditch the "dynamic" requirement, then we can have a relatively static datatype with room to expand, and decide which pieces of data to display and which not to display on the LV side so the dashboard doesn't look messy, and we don't need to mess with the data type too much either.
 
