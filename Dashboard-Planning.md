@@ -1,3 +1,6 @@
+##DashboardUpdater spec (UPDATE 8/9/11)
+Similarly to how the original [DashboardUpdater](https://github.com/prog694/frc/blob/master/desdroid/src/stuy/DashboardUpdater.java) worked, pack all of the digital inputs and all of the analog inputs (directly from the cRIO at a low-ish level) and send to the dashboard. That way, location in the cluster corresponds directly to location on the physical cRIO - if you've physically wired an encoder to digital in channel 4, it'll be the 4th element in the cluster. We'll also need a section of the cluster for joystick data, a section for Enhanced I/O data (preferably set up the same way as Digital I/O data for the cRIO), and a final section for wildcard non-sensor data.
+
 ## Data to send to the dashboard
 * Camera feed
 * Limit switches
