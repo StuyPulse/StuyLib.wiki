@@ -13,8 +13,8 @@
 
 ###DashboardUpdater
 * Similar to past Dashboard classes, it packs data and pushes it to the LabVIEW Dashboard
-* Is dynamic: users can add and remove information to be sent to the dashboard with ease
-* Can determine at runtime what data needs to be sent to the LV Dashboard
+* All analog and digital input from the cRIO is packed to the dashboard, dashboard does not discriminate against what data to send
+* Also has room in the cluster to send joystick, enhancedIO, and non-sensor data to the dashboard.
 * "Stacks" graph inputs vertically, so that multiple sensors can be clearly graphed on the same LV graph
     * Think of a single graph with multiple lines, each line representing a sensor, but instead of the lines stacking upon each other, the lines are spread out, so that it looks like a [logic analyzer display](http://en.wikipedia.org/wiki/Logic_analyzer)
 
