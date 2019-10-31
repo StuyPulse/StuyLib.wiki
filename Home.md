@@ -6,5 +6,4 @@ Stuylib is both a library used on StuyPulse robots, and various other StuyPulse 
 
 ### Links
 * [[Teams]]
-* [[Dashboard Specifications]]
 * [[Framework Specifications]]
